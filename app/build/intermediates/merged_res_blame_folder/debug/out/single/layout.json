@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "com.nkemouo.taskdelegation.app-mergeDebugResources-44:/layout/fragment_dashboard.xml",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.nkemouo.taskdelegation.app-mergeDebugResources-44:/layout/item_member_progress.xml",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/item_member_progress.xml"
+    },
+    {
+        "merged": "com.nkemouo.taskdelegation.app-mergeDebugResources-44:/layout/activity_logs.xml",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/activity_logs.xml"
+    },
+    {
+        "merged": "com.nkemouo.taskdelegation.app-mergeDebugResources-44:/layout/item_comment.xml",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/item_comment.xml"
+    },
+    {
+        "merged": "com.nkemouo.taskdelegation.app-mergeDebugResources-44:/layout/item_activity_log.xml",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/item_activity_log.xml"
+    },
+    {
+        "merged": "com.nkemouo.taskdelegation.app-mergeDebugResources-44:/layout/activity_task_assignment.xml",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/activity_task_assignment.xml"
+    },
+    {
+        "merged": "com.nkemouo.taskdelegation.app-mergeDebugResources-44:/layout/item_task.xml",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/item_task.xml"
+    },
+    {
+        "merged": "com.nkemouo.taskdelegation.app-mergeDebugResources-44:/layout/activity_task_details.xml",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/activity_task_details.xml"
+    },
+    {
+        "merged": "com.nkemouo.taskdelegation.app-mergeDebugResources-44:/layout/activity_team_members.xml",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/activity_team_members.xml"
+    },
+    {
+        "merged": "com.nkemouo.taskdelegation.app-mergeDebugResources-44:/layout/activity_main.xml",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.nkemouo.taskdelegation.app-mergeDebugResources-44:/layout/activity_splash.xml",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.nkemouo.taskdelegation.app-mergeDebugResources-44:/layout/item_team_member.xml",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/item_team_member.xml"
+    },
+    {
+        "merged": "com.nkemouo.taskdelegation.app-mergeDebugResources-44:/layout/activity_progress_tracking.xml",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/activity_progress_tracking.xml"
+    }
+]
