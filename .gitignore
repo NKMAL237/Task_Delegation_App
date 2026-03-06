@@ -1,0 +1,17 @@
+# Build outputs
+build/
+app/build/
+.gradle/
+
+# Large Gradle wrapper files
+gradle/wrapper/gradle-*.zip
+gradle/wrapper/gradle-8.2/
+
+# Local config
+local.properties
+*.iml
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
