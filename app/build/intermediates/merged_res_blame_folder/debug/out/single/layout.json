@@ -12,6 +12,10 @@
         "source": "com.nkemouo.taskdelegation.app-main-47:/layout/activity_logs.xml"
     },
     {
+        "merged": "com.nkemouo.taskdelegation.app-mergeDebugResources-44:/layout/activity_login.xml",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/activity_login.xml"
+    },
+    {
         "merged": "com.nkemouo.taskdelegation.app-mergeDebugResources-44:/layout/item_comment.xml",
         "source": "com.nkemouo.taskdelegation.app-main-47:/layout/item_comment.xml"
     },

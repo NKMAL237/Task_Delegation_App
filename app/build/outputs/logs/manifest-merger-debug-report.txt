@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:2:1-41:12
-INJECTED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:2:1-41:12
-INJECTED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:2:1-41:12
-INJECTED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:2:1-41:12
+ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:2:1-57:12
+INJECTED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:2:1-57:12
+INJECTED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:2:1-57:12
+INJECTED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:2:1-57:12
 MERGED from [androidx.databinding:viewbinding:8.2.0] /home/mrc/.gradle/caches/transforms-3/3c16d2903a07ad868fe41fa504a4ceec/transformed/jetified-viewbinding-8.2.0/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.navigation:navigation-common:2.7.6] /home/mrc/.gradle/caches/transforms-3/bf61f5dc230253c10dee60ca29ff814a/transformed/navigation-common-2.7.6/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.navigation:navigation-runtime:2.7.6] /home/mrc/.gradle/caches/transforms-3/d94ddc5c19da440262d13cb97c31248a/transformed/navigation-runtime-2.7.6/AndroidManifest.xml:17:1-22:12
@@ -69,8 +69,8 @@ MERGED from [androidx.annotation:annotation-experimental:1.3.0] /home/mrc/.gradl
 	xmlns:android
 		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:2:11-69
 application
-ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:4:5-40:19
-INJECTED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:4:5-40:19
+ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:4:5-56:19
+INJECTED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:4:5-56:19
 MERGED from [com.google.android.material:material:1.11.0] /home/mrc/.gradle/caches/transforms-3/74a2558674f6dcad48a387d806131537/transformed/material-1.11.0/AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.11.0] /home/mrc/.gradle/caches/transforms-3/74a2558674f6dcad48a387d806131537/transformed/material-1.11.0/AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/mrc/.gradle/caches/transforms-3/4bcbdb61f70c63be020394c3ae9403e9/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
@@ -125,52 +125,60 @@ category#android.intent.category.LAUNCHER
 ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:18:17-77
 	android:name
 		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:18:27-74
+activity#com.nkemouo.taskdelegation.activities.LoginActivity
+ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:22:9-25:57
+	android:windowSoftInputMode
+		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:25:13-55
+	android:exported
+		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:24:13-37
+	android:name
+		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:23:13-53
 activity#com.nkemouo.taskdelegation.activities.MainActivity
-ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:22:9-23:39
+ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:27:9-29:39
 	android:exported
-		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:23:13-37
+		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:29:13-37
 	android:name
-		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:22:19-58
+		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:28:13-52
 activity#com.nkemouo.taskdelegation.activities.TaskAssignmentActivity
-ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:24:9-26:68
+ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:31:9-34:68
 	android:parentActivityName
-		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:26:13-66
+		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:34:13-66
 	android:exported
-		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:25:13-37
+		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:33:13-37
 	android:name
-		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:24:19-68
+		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:32:13-62
 activity#com.nkemouo.taskdelegation.activities.TaskDetailsActivity
-ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:27:9-29:68
+ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:36:9-39:68
 	android:parentActivityName
-		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:29:13-66
+		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:39:13-66
 	android:exported
-		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:28:13-37
+		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:38:13-37
 	android:name
-		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:27:19-65
+		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:37:13-59
 activity#com.nkemouo.taskdelegation.activities.TeamMembersActivity
-ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:30:9-32:68
+ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:41:9-44:68
 	android:parentActivityName
-		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:32:13-66
+		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:44:13-66
 	android:exported
-		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:31:13-37
+		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:43:13-37
 	android:name
-		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:30:19-65
+		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:42:13-59
 activity#com.nkemouo.taskdelegation.activities.ProgressTrackingActivity
-ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:33:9-35:68
+ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:46:9-49:68
 	android:parentActivityName
-		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:35:13-66
+		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:49:13-66
 	android:exported
-		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:34:13-37
+		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:48:13-37
 	android:name
-		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:33:19-70
+		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:47:13-64
 activity#com.nkemouo.taskdelegation.activities.ActivityLogsActivity
-ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:36:9-38:68
+ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:51:9-54:68
 	android:parentActivityName
-		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:38:13-66
+		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:54:13-66
 	android:exported
-		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:37:13-37
+		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:53:13-37
 	android:name
-		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:36:19-66
+		ADDED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml:52:13-60
 uses-sdk
 INJECTED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from /home/mrc/Desktop/Parrot/TaskDelegationApp/app/src/main/AndroidManifest.xml

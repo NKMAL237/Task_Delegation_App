@@ -1,154 +1,126 @@
 [
     {
-        "merged": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-merged_res-45:/layout_activity_team_members.xml.flat",
-        "source": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-main-47:/layout/activity_team_members.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-anydpi-v26_ic_launcher_foreground.xml.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/mipmap-anydpi-v26/ic_launcher_foreground.xml"
     },
     {
-        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-xxxhdpi_ic_launcher_round.xml.flat",
-        "source": "com.nkemouo.taskdelegation.app-main-47:/mipmap-xxxhdpi/ic_launcher_round.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/layout_activity_team_members.xml.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/activity_team_members.xml"
     },
     {
-        "merged": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-xxxhdpi_ic_launcher.xml.flat",
-        "source": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-main-47:/mipmap-xxxhdpi/ic_launcher.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/mipmap-xxhdpi/ic_launcher_round.png"
     },
     {
-        "merged": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-xhdpi_ic_launcher_round.xml.flat",
-        "source": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-main-47:/mipmap-xhdpi/ic_launcher_round.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/layout_activity_splash.xml.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/activity_splash.xml"
     },
     {
-        "merged": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-merged_res-45:/layout_fragment_dashboard.xml.flat",
-        "source": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-main-47:/layout/fragment_dashboard.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/mipmap-xxhdpi/ic_launcher.png"
     },
     {
-        "merged": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-merged_res-45:/layout_activity_logs.xml.flat",
-        "source": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-main-47:/layout/activity_logs.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/mipmap-mdpi/ic_launcher_round.png"
     },
     {
-        "merged": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-merged_res-45:/layout_item_activity_log.xml.flat",
-        "source": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-main-47:/layout/item_activity_log.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/mipmap-mdpi/ic_launcher.png"
     },
     {
-        "merged": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-hdpi_ic_launcher.xml.flat",
-        "source": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-main-47:/mipmap-hdpi/ic_launcher.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/mipmap-xxxhdpi/ic_launcher_round.png"
     },
     {
-        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-hdpi_ic_launcher_round.xml.flat",
-        "source": "com.nkemouo.taskdelegation.app-main-47:/mipmap-hdpi/ic_launcher_round.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/layout_item_comment.xml.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/item_comment.xml"
     },
     {
-        "merged": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-merged_res-45:/layout_activity_task_assignment.xml.flat",
-        "source": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-main-47:/layout/activity_task_assignment.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/drawable_bg_chip_gray.xml.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/drawable/bg_chip_gray.xml"
     },
     {
-        "merged": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-xxhdpi_ic_launcher.xml.flat",
-        "source": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-main-47:/mipmap-xxhdpi/ic_launcher.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/layout_activity_logs.xml.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/activity_logs.xml"
     },
     {
-        "merged": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-xhdpi_ic_launcher.xml.flat",
-        "source": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-main-47:/mipmap-xhdpi/ic_launcher.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/layout_item_task.xml.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/item_task.xml"
     },
     {
-        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-xxhdpi_ic_launcher.xml.flat",
-        "source": "com.nkemouo.taskdelegation.app-main-47:/mipmap-xxhdpi/ic_launcher.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/layout_activity_progress_tracking.xml.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/activity_progress_tracking.xml"
     },
     {
-        "merged": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-merged_res-45:/layout_activity_main.xml.flat",
-        "source": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-main-47:/layout/activity_main.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/layout_activity_task_assignment.xml.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/activity_task_assignment.xml"
     },
     {
-        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-mdpi_ic_launcher_round.xml.flat",
-        "source": "com.nkemouo.taskdelegation.app-main-47:/mipmap-mdpi/ic_launcher_round.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/drawable_bg_chip_green.xml.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/drawable/bg_chip_green.xml"
     },
     {
-        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-xhdpi_ic_launcher.xml.flat",
-        "source": "com.nkemouo.taskdelegation.app-main-47:/mipmap-xhdpi/ic_launcher.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/menu/bottom_nav_menu.xml"
     },
     {
-        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-xxxhdpi_ic_launcher.xml.flat",
-        "source": "com.nkemouo.taskdelegation.app-main-47:/mipmap-xxxhdpi/ic_launcher.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/layout_item_member_progress.xml.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/item_member_progress.xml"
     },
     {
-        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-hdpi_ic_launcher.xml.flat",
-        "source": "com.nkemouo.taskdelegation.app-main-47:/mipmap-hdpi/ic_launcher.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/layout_activity_main.xml.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/activity_main.xml"
     },
     {
-        "merged": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-merged_res-45:/layout_activity_task_details.xml.flat",
-        "source": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-main-47:/layout/activity_task_details.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/layout_activity_task_details.xml.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/activity_task_details.xml"
     },
     {
-        "merged": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-merged_res-45:/layout_activity_splash.xml.flat",
-        "source": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-main-47:/layout/activity_splash.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/mipmap-xhdpi/ic_launcher_round.png"
     },
     {
-        "merged": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-merged_res-45:/layout_item_team_member.xml.flat",
-        "source": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-main-47:/layout/item_team_member.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/mipmap-hdpi/ic_launcher_round.png"
     },
     {
-        "merged": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-merged_res-45:/layout_activity_progress_tracking.xml.flat",
-        "source": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-main-47:/layout/activity_progress_tracking.xml"
-    },
-    {
-        "merged": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-xxxhdpi_ic_launcher_round.xml.flat",
-        "source": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-main-47:/mipmap-xxxhdpi/ic_launcher_round.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/layout_fragment_dashboard.xml.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/fragment_dashboard.xml"
     },
     {
         "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-anydpi-v26_ic_launcher.xml.flat",
         "source": "com.nkemouo.taskdelegation.app-main-47:/mipmap-anydpi-v26/ic_launcher.xml"
     },
     {
-        "merged": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-merged_res-45:/layout_item_comment.xml.flat",
-        "source": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-main-47:/layout/item_comment.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/layout_activity_login.xml.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/activity_login.xml"
     },
     {
-        "merged": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-merged_res-45:/drawable_bg_chip_gray.xml.flat",
-        "source": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-main-47:/drawable/bg_chip_gray.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/mipmap-xhdpi/ic_launcher.png"
     },
     {
-        "merged": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-mdpi_ic_launcher_round.xml.flat",
-        "source": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-main-47:/mipmap-mdpi/ic_launcher_round.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/mipmap-xxxhdpi/ic_launcher.png"
     },
     {
-        "merged": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-merged_res-45:/drawable_bg_chip_green.xml.flat",
-        "source": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-main-47:/drawable/bg_chip_green.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/layout_item_team_member.xml.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/item_team_member.xml"
     },
     {
-        "merged": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-merged_res-45:/menu_bottom_nav_menu.xml.flat",
-        "source": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-main-47:/menu/bottom_nav_menu.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/layout_item_activity_log.xml.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/layout/item_activity_log.xml"
     },
     {
-        "merged": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-mdpi_ic_launcher.xml.flat",
-        "source": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-main-47:/mipmap-mdpi/ic_launcher.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/drawable/ic_launcher_foreground.xml"
     },
     {
-        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-xxhdpi_ic_launcher_round.xml.flat",
-        "source": "com.nkemouo.taskdelegation.app-main-47:/mipmap-xxhdpi/ic_launcher_round.xml"
-    },
-    {
-        "merged": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-merged_res-45:/layout_item_task.xml.flat",
-        "source": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-main-47:/layout/item_task.xml"
-    },
-    {
-        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-xhdpi_ic_launcher_round.xml.flat",
-        "source": "com.nkemouo.taskdelegation.app-main-47:/mipmap-xhdpi/ic_launcher_round.xml"
-    },
-    {
-        "merged": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-merged_res-45:/layout_item_member_progress.xml.flat",
-        "source": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-main-47:/layout/item_member_progress.xml"
-    },
-    {
-        "merged": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-xxhdpi_ic_launcher_round.xml.flat",
-        "source": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-main-47:/mipmap-xxhdpi/ic_launcher_round.xml"
-    },
-    {
-        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-mdpi_ic_launcher.xml.flat",
-        "source": "com.nkemouo.taskdelegation.app-main-47:/mipmap-mdpi/ic_launcher.xml"
+        "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.nkemouo.taskdelegation.app-main-47:/mipmap-hdpi/ic_launcher.png"
     },
     {
         "merged": "com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
         "source": "com.nkemouo.taskdelegation.app-main-47:/mipmap-anydpi-v26/ic_launcher_round.xml"
-    },
-    {
-        "merged": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-merged_res-45:/mipmap-hdpi_ic_launcher_round.xml.flat",
-        "source": "/home/mrc/.gradle/daemon/8.2/com.nkemouo.taskdelegation.app-main-47:/mipmap-hdpi/ic_launcher_round.xml"
     }
 ]

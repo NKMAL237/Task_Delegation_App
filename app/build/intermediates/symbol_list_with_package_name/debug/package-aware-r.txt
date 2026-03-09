@@ -1473,6 +1473,7 @@ color foreground_material_dark
 color foreground_material_light
 color highlighted_text_material_dark
 color highlighted_text_material_light
+color ic_launcher_background
 color m3_appbar_overlay_color
 color m3_assist_chip_icon_tint_color
 color m3_assist_chip_stroke_color
@@ -3070,6 +3071,7 @@ drawable ic_arrow_back_black_24
 drawable ic_clear_black_24
 drawable ic_clock_black_24dp
 drawable ic_keyboard_black_24dp
+drawable ic_launcher_foreground
 drawable ic_m3_chip_check
 drawable ic_m3_chip_checked_circle
 drawable ic_m3_chip_close
@@ -3223,6 +3225,7 @@ id action_text
 id actions
 id activity_chooser_view_content
 id acv_assign_to
+id acv_role
 id add
 id alertTitle
 id aligned
@@ -3263,6 +3266,7 @@ id btn_mark_done
 id btn_save_draft
 id btn_send_comment
 id btn_start_task
+id btn_submit
 id btn_submit_task
 id buttonPanel
 id cache_measures
@@ -3273,6 +3277,7 @@ id card_priority
 id card_status
 id card_status_badge
 id carryVelocity
+id cb_remember_me
 id center
 id centerCrop
 id centerInside
@@ -3358,11 +3363,15 @@ id endToStart
 id enterAlways
 id enterAlwaysCollapsed
 id et_comment
+id et_confirm_password
 id et_description
 id et_due_date
+id et_name
+id et_password
 id et_search_member
 id et_tags
 id et_task_title
+id et_username
 id exitUntilCollapsed
 id expand_activities_button
 id expanded_menu
@@ -3637,6 +3646,8 @@ id submenuarrow
 id submit_area
 id supportScrollUp
 id tabMode
+id tab_login
+id tab_register
 id tag_accessibility_actions
 id tag_accessibility_clickable_spans
 id tag_accessibility_heading
@@ -3667,10 +3678,15 @@ id textinput_placeholder
 id textinput_prefix_text
 id textinput_suffix_text
 id til_assign_to
+id til_confirm_password
 id til_description
 id til_due_date
+id til_name
+id til_password
+id til_role
 id til_tags
 id til_task_title
+id til_username
 id time
 id title
 id titleDividerNoCustom
@@ -3702,9 +3718,14 @@ id tv_completion_rate
 id tv_created_by
 id tv_created_date
 id tv_date
+id tv_default_hint
 id tv_description
 id tv_done_tasks
 id tv_due_date
+id tv_error
+id tv_forgot_password
+id tv_form_subtitle
+id tv_form_title
 id tv_inprogress_tasks
 id tv_log_action
 id tv_log_actor
@@ -3874,6 +3895,7 @@ layout abc_search_dropdown_item_icons_2line
 layout abc_search_view
 layout abc_select_dialog_material
 layout abc_tooltip
+layout activity_login
 layout activity_logs
 layout activity_main
 layout activity_progress_tracking
@@ -3966,6 +3988,7 @@ layout select_dialog_singlechoice_material
 layout support_simple_spinner_dropdown_item
 menu bottom_nav_menu
 mipmap ic_launcher
+mipmap ic_launcher_foreground
 mipmap ic_launcher_round
 plurals mtrl_badge_content_description
 string abc_action_bar_home_description

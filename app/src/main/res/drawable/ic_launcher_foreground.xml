@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TaskFlow V2 Logo - Lightning bolt in hexagon with checklist -->
+<!-- Place in: app/src/main/res/drawable/ic_launcher_foreground.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="400"
+    android:viewportHeight="400">
+
+    <!-- Hexagon background (dark green) -->
+    <path
+        android:pathData="M200,40 L310,100 L310,220 L200,280 L90,220 L90,100 Z"
+        android:fillColor="#1b4332"
+        android:strokeColor="#00e676"
+        android:strokeWidth="2.5"/>
+
+    <!-- Lightning bolt -->
+    <path
+        android:pathData="M210,75 L162,195 L196,195 L172,265 L248,160 L208,160 L230,75 Z"
+        android:fillColor="#69f0ae"/>
+
+    <!-- Checkbox 1 (checked) -->
+    <path
+        android:pathData="M250,108 L264,108 L264,122 L250,122 Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#00e676"
+        android:strokeWidth="1.5"/>
+    <path
+        android:pathData="M253,115 L257,119 L262,112"
+        android:fillColor="#00000000"
+        android:strokeColor="#00e676"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M272,112 L302,112 L302,117 L272,117 Z"
+        android:fillColor="#00e676"
+        android:fillAlpha="0.7"/>
+
+    <!-- Checkbox 2 (checked) -->
+    <path
+        android:pathData="M250,130 L264,130 L264,144 L250,144 Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#00e676"
+        android:strokeWidth="1.5"
+        android:strokeAlpha="0.7"/>
+    <path
+        android:pathData="M253,137 L257,141 L262,134"
+        android:fillColor="#00000000"
+        android:strokeColor="#00e676"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeAlpha="0.7"/>
+    <path
+        android:pathData="M272,134 L294,134 L294,139 L272,139 Z"
+        android:fillColor="#00e676"
+        android:fillAlpha="0.5"/>
+
+    <!-- Checkbox 3 (pending) -->
+    <path
+        android:pathData="M250,152 L264,152 L264,166 L250,166 Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#69f0ae"
+        android:strokeWidth="1.5"
+        android:strokeAlpha="0.4"/>
+    <path
+        android:pathData="M272,156 L298,156 L298,161 L272,161 Z"
+        android:fillColor="#69f0ae"
+        android:fillAlpha="0.3"/>
+
+</vector>
